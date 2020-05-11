@@ -15,7 +15,35 @@ Let's look at two words that don't make sense yet: `static` and `void`. We will 
 
 We have now defined a new function, though it doesn't do anything yet. Visual Studio is also unhappy with us again; we have defined the return type to be double but it correctly and helpfully is telling us (if you mouse over the red-underlined "f") "not all code paths return a value". This means that it is expecting a `double` to be returned by the function but the code inside the function isn't actually returning anything; the function is not going to behave as expected.
 
-Let's define what our function actually does and make sure this content aligns with how we defined the expected input and output of our function. Inside of the `{` and `}` region, add the line `return x;`. Now Visual Studio is happy because it is expecting a return type of `double` and we have added code to return a `double`, because x is of a `double` type.
+Let's define what our function actually does and make sure this content aligns with how we defined the expected input and output of our function. Inside of the `{` and `}` region, add the line `return x * x;`. Now Visual Studio is happy because it is expecting a return type of `double` and we have added code to return a `double`, because x is of a `double` type.
+
+<details>
+  <summary>Code</summary>
+  
+  Your file should look like this. If it doesn't, don't copy! Figure out why yours is different and edit it accordingly.
+  
+  ```cs
+  static double f(double x)
+  {
+     return x * x;
+  }
+  ```
+  
+</details>
+
+Call this function from the `Main` method, passing in your favorite number for the parameter. Store the output of this function call in a variable and output it to the console. Did it behave as expected? (i.e., did it square the number you passed in?)
+
+<details>
+  <summary>Code</summary>
+  
+  Your file should look like this. If it doesn't, don't copy! Figure out why yours is different and edit it accordingly.
+  
+  ```cs
+  double squaredValue = f(4);
+  Console.WriteLine(squaredValue);
+  ```
+  
+</details>
 
 ### Conditional statements
 
