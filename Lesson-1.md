@@ -18,8 +18,10 @@ An important concept in computer programming is _computational efficiency_. Ther
 This concept may not be particularly important at first; if a result is produced in 50 milliseconds versus 500 milliseconds, who cares? A difference of 450ms is not particularly important to most humans. However, computational efficiency can be surprising; one method may take 30 seconds and another may take 30 minutes. Thus it is important to understand how to write code that the computer can execute quickly; such code is said to be efficient code.
 
 These articles are here for later reference:
-Costs of common operations in C# (see Table 1): https://docs.microsoft.com/en-us/previous-versions/dotnet/articles/ms973852(v=msdn.10)?redirectedfrom=MSDN
-Measuring efficiency of your code: https://stackoverflow.com/questions/14019510/calculate-the-execution-time-of-a-method
+
+* [Costs of common operations in C#](https://docs.microsoft.com/en-us/previous-versions/dotnet/articles/ms973852(v=msdn.10)?redirectedfrom=MSDN) (see Table 1)
+
+* [How to measure how long it takes to run your code](https://stackoverflow.com/questions/14019510/calculate-the-execution-time-of-a-method)
 
 ### Storing and Retrieving Data
 Much like the human brain, computers store and interact with data. That is how they perform their calculations; the data that is being manipulated is stored somewhere, and the processor performs the operation on that stored data. Again, much like humans, computers have short-term and long-term memory. Short-term memory is called "Random Access Memory" (RAM). Often this is just called "memory". This short-term memory is emptied when the computer is turned off. Long-term memory is called "hard drive", "hard disk", or "disk", and persists beyond when the computer is turned off. The processor that manipulates the stored data is called the "Central Processing Unit" (CPU) or often just "processor".
