@@ -84,7 +84,7 @@ Here are some types in C# that you should be familiar with:
 
 One thing to take note of is that we named this variable `input`. We can give our variables almost any name we like; some words are reserved by the C# compiler (called _keywords_, like `string`) because if we used them as a variable name it would confuse the compiler. **It is very important to give your variables meaningful, descriptive names.** In a team setting, other programmers will be looking at your code, trying to understand it. If you use meaningful names, it will help other programmers to understand your code. **Get in the habit of giving your variables useful names now.**
 
-`=` is the next part of the code line; it is the assignment operator. It assigns the data on the right into part on the left.
+`=` is the next part of the code line; it is the _assignment operator_. It assigns the data on the right into part on the left.
 
 `Console.ReadLine()` is a function that reads a line from the console. It _returns_ a `string` type as output.
 
