@@ -51,7 +51,7 @@ Consider the similarity to a math function:
 
 f(x) = x<sup>2</sup>
 
-x is the input, the square is the manipulation, and the output of the data is whatever number x<sup>2</sup> comes out to be.
+x is the input, the square is the manipulation, and the output is whatever number x<sup>2</sup> comes out to be.
 
 For the program we just ran, `Hello World!` written to the console is the output. You can close the command prompt window and go back to Visual Studio. If you look at the code, you will see the command `Console.WriteLine("Hello World!");`. This is C# code. It tells the computer to write `Hello World!` to the console, and that's exactly what happened. `Hello World!` was the input to the function, `Console.WriteLine` was the manipulation, and the output was `Hello World!` on your console.
 
