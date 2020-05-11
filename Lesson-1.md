@@ -38,7 +38,7 @@ Also install [Git](https://git-scm.com/downloads). Git is a tool for downloading
 1. Open Visual Studio and create a new project. Select the Console App (.NET Core) template. Name your project "HelloWorld".
 2. On the top area of Visual Studio, click the button with the green arrow that says "ConsoleCalculator". This runs the program.
 
-A window should pop up (probably a black box) that prints out some text. The window is called the _command prompt_, or _command-line interface_ (CLI). In the old days the command prompt was used to provide commands to the computer and in some cases it is still used for that purpose. You are able to provide C# commands to it through a C# compiler, but we won't cover that here; generally, this functionality is not useful. However we can have our C# programs write text to the command prompt. This is called _output_ - the result of your program. 
+A window should pop up (probably a black box) that prints out some text. The window is called the _command prompt_, or _command-line interface_ (CLI) or "console". In the old days the console was used to provide commands to the computer, and in some cases it is still used for that purpose. It is possible to provide C# commands to the console, but we won't cover that here; generally, this functionality is not useful. However we can have our C# programs write text to the command prompt. This is called _output_ - the result of your program. 
 
 Generally speaking, the workflow of a program is: 
 
@@ -52,9 +52,18 @@ f(x) = x<sup>2</sup>
 
 x is the input, the square is the manipulation, and the output of the data is whatever number x<sup>2</sup> comes out to be.
 
-For the program we just ran, "Hello World!" is the output. You can close the command prompt window and go back to Visual Studio. If you look at the code, you will see the command `Console.WriteLine("Hello World!");`. This is C# code. It tells the computer to write `Hello World!` to the command prompt, and that's exactly what happened. `Hello World!` was the input to the function, `Console.WriteLine` was the manipulation, and the output was `Hello World!` on your command prompt.
+For the program we just ran, `Hello World!` written to the console is the output. You can close the command prompt window and go back to Visual Studio. If you look at the code, you will see the command `Console.WriteLine("Hello World!");`. This is C# code. It tells the computer to write `Hello World!` to the console, and that's exactly what happened. `Hello World!` was the input to the function, `Console.WriteLine` was the manipulation, and the output was `Hello World!` on your console.
 
 ### Storing data in primitive types (int, double, etc.)
+
+So now we are able to call functions in C# with some input in the code and write some output. Often, though, we want to be able to take input from the user of the program rather than editing the code to provide input. This makes the program more flexible; different inputs can be run without having to re-compile the code for each input.
+
+Let's store some data in memory. Type these lines below the existing Console.WriteLine in Visual Studio:
+
+`string input = Console.ReadLine();`
+`Console.WriteLine(input);`
+
+Start the program. The program will print out `Hello World!` and then wait for input. You can type in whatever you want - for example, `test`. Then hit enter. The program will output what you just typed in.
 
 
 
