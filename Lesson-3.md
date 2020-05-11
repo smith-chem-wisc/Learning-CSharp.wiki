@@ -6,4 +6,4 @@
 
 ### Loops
 
-# Homework - Calculator Part 3
+## Homework - Calculator Part 3
