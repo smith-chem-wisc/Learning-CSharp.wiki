@@ -35,8 +35,9 @@ First you will need [Visual Studio Community Edition](https://visualstudio.micro
 
 Also install [Git](https://git-scm.com/downloads). Git is a tool for downloading and uploading code over the Internet.
 
+Now: 
 1. Open Visual Studio and create a new project. Select the Console App (.NET Core) template. Name your project "HelloWorld".
-2. On the top area of Visual Studio, click the button with the green arrow that says "ConsoleCalculator". This runs the program.
+2. On the top area of Visual Studio, click the button with the green arrow that says "HelloWorld". This runs the program.
 
 A window should pop up (probably a black box) that prints out some text. The window is called the _command prompt_, or _command-line interface_ (CLI) or "console". In the old days the console was used to provide commands to the computer, and in some cases it is still used for that purpose. It is possible to provide C# commands to the console, but we won't cover that here; generally, this functionality is not useful. However we can have our C# programs write text to the command prompt. This is called _output_ - the result of your program. 
 
