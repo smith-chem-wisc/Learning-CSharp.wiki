@@ -77,7 +77,7 @@ Here are some types in C# that you should be familiar with:
 
 `char` - a character. For example `c` or `1`.
 
-`int` - an integer number. For example, `1` or `-20`. This does not include decimal numbers such as `1.5`.
+`int` - an integer number. For example, `1` or `-20`. Does not include decimal numbers such as `1.5`.
 
 `double` - a decimal number. For example, `1` or `-1.5`.
 
