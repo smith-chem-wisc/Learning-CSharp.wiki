@@ -1,4 +1,4 @@
-Welcome to the Learning-CSharp wiki!
+Welcome to the Learning C# wiki!
 
 
 The following is an outline of the course content and will be updated (and links added) as the course develops.
