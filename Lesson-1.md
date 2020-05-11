@@ -54,7 +54,7 @@ x is the input, the square is the manipulation, and the output of the data is wh
 
 For the program we just ran, `Hello World!` written to the console is the output. You can close the command prompt window and go back to Visual Studio. If you look at the code, you will see the command `Console.WriteLine("Hello World!");`. This is C# code. It tells the computer to write `Hello World!` to the console, and that's exactly what happened. `Hello World!` was the input to the function, `Console.WriteLine` was the manipulation, and the output was `Hello World!` on your console.
 
-### Storing data in primitive types (int, double, etc.)
+### Storing data
 
 So now we are able to call functions in C# with some input in the code and write some output. Often, though, we want to be able to take input from the user of the program rather than editing the code to provide input. This makes the program more flexible; different inputs can be run without having to re-compile the code for each input.
 
