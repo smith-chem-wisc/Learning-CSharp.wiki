@@ -33,6 +33,8 @@ Let's define what our function actually does and make sure this content aligns w
 
 Call this function from the `Main` method, passing in your favorite number for the parameter. Store the output of this function call in a variable and output it to the console. Did it behave as expected? (i.e., did it square the number you passed in?)
 
+One last thing. "f" is not a useful name for a function. Rename it to something useful - how about `Square`?
+
 <details>
   <summary>Code</summary>
   
