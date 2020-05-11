@@ -65,7 +65,31 @@ Let's store some data in memory. Type these lines below the existing Console.Wri
 
 Start the program. The program will print out `Hello World!` and then wait for input. You can type in whatever you want - for example, `test`. Then hit enter. The program will output what you just typed in.
 
+Let's examine what those 2 new lines of code do.
 
+`string input` tells the computer that you want to store some data in RAM; this is called _declaring a variable_, where `input` is the name of the variable and `string` is the variable's type. In C#, data is "typed", meaning that certain data is labeled as a certain type. This helps the computer figure out what operations are possible to perform on that data. For example, 2<sup>2</sup> is a valid mathematical operation but hi<sup>2</sup> is not; "hi" is not a number and so the square operation is not valid for that type. 
+
+Here are some types in C# that you should be familiar with:
+
+`string` - any text. For example `hi` or `1345`. 
+`char` - a character. For example `c` or `1`.
+`int` - an integer number. For example, `1` or `-20`. This does not include decimal numbers such as `1.5`.
+`double` - a decimal number. For example, `1` or `-1.5`.
+`bool` - a boolean. Can be only either `true` or `false`.
+
+One thing to take note of is that we named this variable `input`. We can give our variables almost any name we like; some words are reserved by the C# compiler (called _keywords_, like `string`) because if we used them as a variable name it would confuse the compiler. **It is very important to give your variables meaningful, descriptive names.** In a team setting, other programmers will be looking at your code, trying to understand it. If you use meaningful names, it will help other programmers to understand your code. **Get in the habit of giving your variables useful names now.**
+
+`=` is the next part of the code line; it is the assignment operator. It assigns the data on the right into part on the left.
+
+`Console.ReadLine()` is a function that reads a line from the console. It `returns` a `string` type as output.
+
+`;` tells the compiler that the command is done.
+
+Thus this line of code is telling the computer to: 
+* use a function to read in a line of text from the console, 
+* store the output of this function in a variable of type `string`, which is named `input`
+
+The next line of code writes the `input` variable to the console. Since we stored whatever we typed in to the console in to the `input` variable, and then we print out the `input` variable, the console will print out whatever we typed in to the console.
 
 ## Homework 1
 ### Calculator - Part 1
