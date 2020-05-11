@@ -28,12 +28,31 @@ Much like the human brain, computers store and interact with data. That is how t
 
 RAM is much faster to retrieve data from than from disk. The exact amount that RAM is faster by depends on how the data is stored and other factors, but generally it is between 6 and 100,000 times faster. RAM, however, is more expensive (in dollars) than disk space. Thus they are used for different purposes: the disk stores installed programs and data not currently in use, and when a program or data is currently in use, it is loaded into RAM.
 
-### Input and Output (I/O) (from/to console, from/to disk)
+### Input and Output (I/O)
 Until now we have written no code. Let's change that.
 
 First you will need [Visual Studio Community Edition](https://visualstudio.microsoft.com/vs/). Visual Studio contains a C# compiler and other niceties that make coding in C# easier, such as syntax highlighting and autocomplete.
 
 Also install [Git](https://git-scm.com/downloads). Git is a tool for downloading and uploading code over the Internet.
+
+1. Open Visual Studio and create a new project. Select the Console App (.NET Core) template. Name your project "HelloWorld".
+2. On the top area of Visual Studio, click the button with the green arrow that says "ConsoleCalculator". This runs the program.
+
+A window should pop up (probably a black box) that prints out some text. The window is called the _command prompt_, or _command-line interface_ (CLI). In the old days the command prompt was used to provide commands to the computer and in some cases it is still used for that purpose. You are able to provide C# commands to it through a C# compiler, but we won't cover that here; generally, this functionality is not useful. However we can have our C# programs write text to the command prompt. This is called _output_ - the result of your program. 
+
+Generally speaking, the workflow of a program is: 
+
+Input -> Manipulation -> Output
+
+"Input" is data stored in RAM or on the disk. "Manipulation" retrieves this data and does the operations that we have told the computer to perform on the data. "Output" is the manipulated data; often we want to store this again into memory or on to the disk.
+
+Consider the similarity to a math function:
+
+f(x) = x<sup>2</sup>
+
+x is the input, the square is the manipulation, and the output of the data is whatever number x<sup>2</sup> comes out to be.
+
+For the program we just ran, "Hello World!" is the output. You can close the command prompt window and go back to Visual Studio. If you look at the code, you will see the command `Console.WriteLine("Hello World!");`. This is C# code. It tells the computer to write `Hello World!` to the command prompt, and that's exactly what happened. `Hello World!` was the input to the function, `Console.WriteLine` was the manipulation, and the output was `Hello World!` on your command prompt.
 
 ### Storing data in primitive types (int, double, etc.)
 
