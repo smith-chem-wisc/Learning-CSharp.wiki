@@ -1,6 +1,12 @@
 ## Lesson 1
 ### Why code? The purpose of a program (automation of work)
+Computers were invented to perform computations so that humans don't have to. Computers are thus meant to save time and effort by performing menial computational work that would be time-consuming and/or tedious for humans to do. 
 
+However, computers must be told what the computation is; for example, you could have the computer print out all numbers for 2^x where x ranges from 0 to 100. You could do this calculation manually but it would take a while; a computer could do this in milliseconds. However, it must be told to calculate 2^x from x=0 to x=100. 
+
+This is what computer programming is: a set of instructions for computers to perform. It is the task of the computer programmer to give the computer accurate instructions. Computers are very literal beings and need to be given tasks in a very specific manner; they have their own language with its own syntax, vocabulary, etc. called "machine language".
+
+Machine language is very difficult for humans to understand and learn, and so we have created intermediate languages that are intelligible to us. The programming language we will use in these lessons is C# (pronounced "see sharp"). Luckily, the C# language was invented by humans and so it is designed to be easy to learn. This intermediate language is transformed ("compiled") into machine language automatically by a C# compiler.
 
 ### CPU, RAM, and disk; time cost of storing/retrieving data from RAM vs. disk
 
