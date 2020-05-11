@@ -1,12 +1,16 @@
 ## Lesson 1
-### Why code? The purpose of a program (automation of work)
+### Why code?
 Computers were invented to perform computations so that humans don't have to. Computers are thus meant to save time and effort by performing menial computational work that would be time-consuming and/or tedious for humans to do. 
 
-However, computers must be told what the computation is; for example, you could have the computer print out all numbers for 2^x where x ranges from 0 to 100. You could do this calculation manually but it would take a while; a computer could do this in milliseconds. However, it must be told to calculate 2^x from x=0 to x=100. 
+However, computers must be told what the computation is; for example, you could have the computer print out all numbers for 2<sup>x</sup> where x ranges from 0 to 100. You could do this calculation manually but it would take a while; a computer could do this in milliseconds. However, it must be told to calculate 2<sup>x</sup> from x=0 to x=100. 
 
 This is what computer programming is: a set of instructions for computers to perform. It is the task of the computer programmer to give the computer accurate instructions. Computers are very literal beings and need to be given tasks in a very specific manner; they have their own language with its own syntax, vocabulary, etc. called "machine language".
 
 Machine language is very difficult for humans to understand and learn, and so we have created intermediate languages that are intelligible to us. The programming language we will use in these lessons is C# (pronounced "see sharp"). Luckily, the C# language was invented by humans and so it is designed to be easy to learn. This intermediate language is transformed ("compiled") into machine language automatically by a C# compiler.
+
+The example used above (regarding the 2<sup>x</sup> calculation) may not spark your imagination, but consider this: in proteomics, we collect data files that have tens of thousands of MS2 (fragmentation) spectra. Each of those spectra could contain the fragmentation information from a peptide. But we don't know which peptide. So we generate a massive list of millions of theoretical peptides, match those peptides to the tens of thousands of MS2 spectra, and pick the peptide that best corresponds to the experimental spectrum for each MS2 scan. 
+
+A human could do this, but not on a feasible timescale; it would take weeks or months for a single data file and would not be an enjoyable experience. Computers can perform this menial work in a matter of minutes, leaving humans to perform more interesting tasks like interpreting what the search results mean.
 
 ### CPU, RAM, and disk; time cost of storing/retrieving data from RAM vs. disk
 
