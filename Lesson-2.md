@@ -70,7 +70,7 @@ These operators are fairly straightforward and mostly concern math. There are ot
 * [List of Operators in C#](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)
 
 ### Converting between types
-As you may have noticed, if you have tried to read in a number from the console using the Console.ReadLine function, you cannot store the result `double` type; the code will not compile. The Console.ReadLine returns a `string`, not a `double`.
+As you may have noticed, if you have tried to read in a number from the console using the Console.ReadLine function, you cannot store the result in a `double` variable; the code will not compile. The Console.ReadLine returns a `string`, not a `double`.
 
 This can be remedied by first storing the output of Console.ReadLine in a `string`, then converting that `string` into a `double` and storing that `double`. You can use the `double.Parse` method, passing in a `string` and getting a `double` as an output. Store the output from that function call in a `double` variable. Pass this `double` into the `Square` method we just wrote. Then write the output of that function out to the console. 
 
