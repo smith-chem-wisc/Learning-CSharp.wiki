@@ -47,6 +47,51 @@ Call this function from the `Main` method, passing in your favorite number for t
 
 One last thing. "f" is not a descriptive name for a function. Rename it to something useful - how about `Square`?
 
+### Operators
+So far we have encountered two operators, `=` and `*`. `=` is the assignment operator that we discussed in Lesson 1. `*` is fairly straightforward - it multiplies two numbers together. You can experiment with this operator - try multiplying an `int` and a `double`, a `string` and a `double`, etc.
+
+Here are some operators you should know:
+`+` - add
+`-` - subtract
+`*` - multiply
+`/` - divide
+`%` - remainer; e.g., `4 % 3` returns `1`.
+`=` - assignment
+`(` and `)` - used for order of operations; e.g., `(3 + 1) * 2` returns `8`.
+
+These operators are fairly straightforward and mostly concern math. There are other operators we'll encounter over the next few lessons.
+* [List of Operators in C#](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/)
+
+### Converting between types
+As you may have noticed, if you have tried to read in a number from the console using the Console.ReadLine function, it does not work. If you try to store the output of this function in a `double` type, the code will not compile; the Console.ReadLine returns a `string`, not a `double`.
+
+This can be remedied by first storing the output of Console.ReadLine in a `string`, then converting that `string` into a `double` and storing that `double`. You can use the `double.Parse` method, passing in a `string` and getting a `double` as an output. Store the output from that function call in a `double` variable. Pass this `double` into the `Square` method we just wrote. Then write the output of that function out to the console. 
+
+You should be able to read in a number from the user and write the square of that value to the console.
+<details>
+  <summary>Code</summary>
+  
+  Your file should look like this. If it doesn't, don't copy! Figure out why yours is different and edit it accordingly.
+  
+  ```cs
+  static void Main(string[] args)
+  {
+        Console.WriteLine("Type in a number:");
+        string input = Console.ReadLine();
+        double value = double.Parse(input);
+        double squaredValue = Square(4);
+        Console.WriteLine("That number's square is:");
+        Console.WriteLine(squaredValue);
+  }
+
+  static double Square(double x)
+  {
+        return x * x;
+  }
+  ```
+  
+</details>
+
 ### Conditional statements
 
 
