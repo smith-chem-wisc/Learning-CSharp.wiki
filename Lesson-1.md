@@ -4,7 +4,7 @@ Computers were invented to perform computations so that humans don't have to. Co
 
 However, computers must be told what the computation is; for example, you could have the computer print out all numbers for 2<sup>x</sup> where x ranges from 0 to 100. You could do this calculation manually but it would take a while; a computer could do this in milliseconds. However, it must be told to calculate 2<sup>x</sup> from x=0 to x=100. 
 
-This is what computer programming is: a set of instructions for computers to perform. It is the task of the computer programmer to give the computer accurate instructions. Computers are very literal beings and need to be given tasks in a very specific manner; they have their own language with its own syntax, vocabulary, etc. called "machine language".
+This is what `computer programming` is: a set of instructions for computers to perform. It is the task of the computer programmer to give the computer accurate instructions. Computers are very literal beings and need to be given tasks in a very specific manner; they have their own language with its own syntax, vocabulary, etc. called _machine language_.
 
 Machine language is very difficult for humans to understand and learn, and so we have created intermediate languages that are intelligible to us. The programming language we will use in these lessons is C# (pronounced "see sharp"). Luckily, the C# language was invented by humans and so it is designed to be easy to learn. This intermediate language is transformed ("compiled") into machine language automatically by a C# compiler.
 
@@ -12,11 +12,22 @@ The example used above (regarding the 2<sup>x</sup> calculation) may not spark y
 
 A human could do this, but not on a feasible timescale; it would take weeks or months for a single data file and would not be an enjoyable experience. Computers can perform this menial work in a matter of minutes, leaving humans to perform more interesting tasks like interpreting what the search results mean.
 
-### CPU, RAM, and disk; time cost of storing/retrieving data from RAM vs. disk
+### Computational Efficiency
+An important concept in computer programming is _computational efficiency_. There are different ways to perform a calculation, and some methods are more efficient than others. In a computer programming context, efficiency refers to how quickly the computer can perform the task. For example, if method A and method B produce the same answer to the same question, but B produces the answer more quickly, it is said to be more computationally efficient.
 
+This concept may not be particularly important at first; if a result is produced in 50 milliseconds versus 500 milliseconds, who cares? A difference of 450ms is not particularly important to most humans. However, computational efficiency can be surprising; one method may take 30 seconds and another may take 30 minutes. Thus it is important to understand how to write code that the computer can execute quickly; such code is said to be efficient code.
+
+These articles are here for later reference:
+Costs of common operations in C# (see Table 1): https://docs.microsoft.com/en-us/previous-versions/dotnet/articles/ms973852(v=msdn.10)?redirectedfrom=MSDN
+Measuring efficiency of your code: https://stackoverflow.com/questions/14019510/calculate-the-execution-time-of-a-method
+
+### Storing and Retrieving Data
+Much like the human brain, computers store and interact with data. That is how they perform their calculations; the data that is being manipulated is stored somewhere, and the processor performs the operation on that stored data. Again, much like humans, computers have short-term and long-term memory. Short-term memory is called "Random Access Memory" (RAM). Often this is just called "memory". This short-term memory is emptied when the computer is turned off. Long-term memory is called "hard drive", "hard disk", or "disk", and persists beyond when the computer is turned off. The processor that manipulates the stored data is called the "Central Processing Unit" (CPU) or often just "processor".
+
+RAM is much faster to retrieve data from than from disk. The exact amount that RAM is faster by depends on how the data is stored and other factors, but generally it is between 6 and 100,000 times faster. RAM, however, is more expensive (in dollars) than disk space. Thus they are used for different purposes: the disk stores installed programs and data not currently in use, and when a program or data is currently in use, it is loaded into RAM.
 
 ### Input and Output (I/O) (from/to console, from/to disk)
-
+Until now we have written no code. 
 
 ### Storing data in primitive types (int, double, etc.)
 
