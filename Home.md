@@ -43,6 +43,7 @@ The following is an outline of the course content and will be updated (and links
 
 **UNIT 6 - ADVANCED AND MISCELLANEOUS TOPICS**
 * linq
+* try/catch/throw and exceptions
 * parallelization and parallel debugging
   * race conditions, locks, lock contention
   * partitioning
