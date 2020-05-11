@@ -74,30 +74,8 @@ As you may have noticed, if you have tried to read in a number from the console 
 
 This can be remedied by first storing the output of Console.ReadLine in a `string`, then converting that `string` into a `double` and storing that `double`. You can use the `double.Parse` method, passing in a `string` and getting a `double` as an output. Store the output from that function call in a `double` variable. Pass this `double` into the `Square` method we just wrote. Then write the output of that function out to the console. 
 
-You should be able to read in a number from the console and write the square of that value to the console.
-<details>
-  <summary>Code</summary>
-  
-  Your file should look like this. If it doesn't, don't copy! Figure out why yours is different and edit it accordingly.
-  
-  ```cs
-  static void Main(string[] args)
-  {
-        Console.WriteLine("Type in a number:");
-        string input = Console.ReadLine();
-        double value = double.Parse(input);
-        double squaredValue = Square(4);
-        Console.WriteLine("That number's square is:");
-        Console.WriteLine(squaredValue);
-  }
-
-  static double Square(double x)
-  {
-        return x * x;
-  }
-  ```
-  
-</details>
-
 # Homework 2
 ### Calculator - Part 2
+* Edit your program so that it can read in a number from the console and write the square of that value to the console.
+* When you get that working, run it and imagine that you weren't the one who wrote the program. Imagine you were a user of this program and not its creator. Is clear what the program does? Is it clear what the program is expecting from the user in terms of input? How could you make it more user-friendly instead of user-hostile? Perform those tasks that you can think of.
+* If you put in a non-number, what happens? Do you get an error message? If so, does the error message describe the problem well? From a user standpoint, is the error message confusing or helpful?
