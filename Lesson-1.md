@@ -4,7 +4,7 @@ Computers were invented to perform computations so that humans don't have to. Co
 
 However, computers must be told what the computation is; for example, you could have the computer print out all numbers for 2<sup>x</sup> where x ranges from 0 to 100. You could do this calculation manually but it would take a while; a computer could do this in milliseconds. However, it must be told to calculate 2<sup>x</sup> from x=0 to x=100. 
 
-This is what `computer programming` is: a set of instructions for computers to perform. It is the task of the computer programmer to give the computer accurate instructions. Computers are very literal beings and need to be given tasks in a very specific manner; they have their own language with its own syntax, vocabulary, etc. called _machine language_.
+This is what _computer programming_ is: a set of instructions for computers to perform. It is the task of the computer programmer to give the computer accurate instructions. Computers are very literal beings and need to be given tasks in a very specific manner; they have their own language with its own syntax, vocabulary, etc. called _machine language_.
 
 Machine language is very difficult for humans to understand and learn, and so we have created intermediate languages that are intelligible to us. The programming language we will use in these lessons is C# (pronounced "see sharp"). Luckily, the C# language was invented by humans and so it is designed to be easy to learn. This intermediate language is transformed ("compiled") into machine language automatically by a C# compiler.
 
