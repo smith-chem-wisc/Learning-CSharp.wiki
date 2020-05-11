@@ -14,7 +14,7 @@ A human could do this, but not on a feasible timescale; it would take weeks or m
 ### Computational Efficiency
 An important concept in computer programming is _computational efficiency_. There are different ways to perform a calculation, and some methods are more efficient than others. In a computer programming context, efficiency refers to how quickly the computer can perform the task. For example, if method A and method B produce the same answer to the same question, but B produces the answer more quickly, it is said to be more computationally efficient.
 
-This concept may not be particularly important at first; if a result is produced in 50 milliseconds versus 500 milliseconds, who cares? A difference of 450ms is negligible to most humans. However, computational efficiency can be surprising; one method may take 30 seconds and another may take 30 minutes. Some may take days, months, or years! Thus it is important to understand how to write code that the computer can execute quickly; such code is said to be efficient code.
+This concept may not be particularly important at first; if a result is produced in 50 milliseconds versus 500 milliseconds, who cares? A difference of 450ms is negligible to most humans. However, differences in computational efficiency can be dramatic and surprising; one method may take 30 seconds and another may take 30 minutes. Some may take days, months, or years! Thus it is important to understand how to write code that the computer can execute quickly; such code is said to be efficient code.
 
 These articles are here for later reference:
 
