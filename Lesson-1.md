@@ -1,4 +1,3 @@
-## Lesson 1
 ### Why code?
 Computers were invented to perform computations so that humans don't have to. Computers are thus meant to save time and effort by performing menial computational work that would be time-consuming and/or tedious for humans to do. 
 
