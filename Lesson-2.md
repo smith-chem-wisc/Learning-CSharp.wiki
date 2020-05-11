@@ -51,12 +51,19 @@ One last thing. "f" is not a descriptive name for a function. Rename it to somet
 So far we have encountered two operators, `=` and `*`. `=` is the assignment operator that we discussed in Lesson 1. `*` is fairly straightforward - it multiplies two numbers together. You can experiment with this operator - try multiplying an `int` and a `double`, a `string` and a `double`, etc.
 
 Here are some operators you should know:
+
 `+` - add
+
 `-` - subtract
+
 `*` - multiply
+
 `/` - divide
-`%` - remainer; e.g., `4 % 3` returns `1`.
+
+`%` - remainder; e.g., `4 % 3` returns `1`.
+
 `=` - assignment
+
 `(` and `)` - used for order of operations; e.g., `(3 + 1) * 2` returns `8`.
 
 These operators are fairly straightforward and mostly concern math. There are other operators we'll encounter over the next few lessons.
