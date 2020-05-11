@@ -31,7 +31,16 @@ The following is an outline of the course content and will be updated (and links
   * formalism: O-notation
 * hashcodes (+hashsets, dictionaries)
 
-**UNIT 5 - PROJECT MANAGEMENT**
+**UNIT 5 - ADVANCED AND MISCELLANEOUS TOPICS**
+* linq
+* try/catch/throw and exceptions
+* parallelization and parallel debugging
+  * race conditions, locks, lock contention
+  * partitioning
+* interfaces, abstract methods/classes
+* inheritance
+
+**UNIT 6 - PROJECT MANAGEMENT**
 * team-based programming on large, persistent projects
 * github - cloning, forks, branches, pull requests, merge conflicts, code review
 * libraries and nuget packages
@@ -40,12 +49,3 @@ The following is an outline of the course content and will be updated (and links
 * unit tests and code coverage
 * continuous integration
 * Docker & containerization
-
-**UNIT 6 - ADVANCED AND MISCELLANEOUS TOPICS**
-* linq
-* try/catch/throw and exceptions
-* parallelization and parallel debugging
-  * race conditions, locks, lock contention
-  * partitioning
-* interfaces, abstract methods/classes
-* inheritance
