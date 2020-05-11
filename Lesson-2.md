@@ -99,14 +99,5 @@ You should be able to read in a number from the user and write the square of tha
   
 </details>
 
-### Conditional statements
-
-
-### Code style and cleanliness
-
-
-### Loops
-
-
 # Homework 2
 ### Calculator - Part 2
