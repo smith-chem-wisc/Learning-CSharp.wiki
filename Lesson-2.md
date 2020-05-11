@@ -74,7 +74,7 @@ As you may have noticed, if you have tried to read in a number from the console 
 
 This can be remedied by first storing the output of Console.ReadLine in a `string`, then converting that `string` into a `double` and storing that `double`. You can use the `double.Parse` method, passing in a `string` and getting a `double` as an output. Store the output from that function call in a `double` variable. Pass this `double` into the `Square` method we just wrote. Then write the output of that function out to the console. 
 
-You should be able to read in a number from the user and write the square of that value to the console.
+You should be able to read in a number from the console and write the square of that value to the console.
 <details>
   <summary>Code</summary>
   
