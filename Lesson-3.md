@@ -32,17 +32,17 @@ i.e., a `bool` variable does not need to be declared ahead of time. The `<` oper
 ### Conditional Operators
 There are a number of conditional operators in C#, which are operations which return a boolean as output. Here are the most important ones:
 
-`>` - greater than
+`>` - is greater than
 
-`<` - less than
+`<` - is less than
 
-`>=` - greater than or equal to
+`>=` - is greater than or equal to
 
-`<=` - less than or equal to
+`<=` - is less than or equal to
 
-`==` - equals
+`==` - is equal to
 
-`!=` - not equals
+`!=` - is not equal to
 
 `&&` - and
 
