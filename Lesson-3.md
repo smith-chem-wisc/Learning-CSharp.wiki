@@ -1,5 +1,5 @@
 ### Conditional statements
-The `bool` type was mentioned in Lesson 1. This data type may seem rather foreign and strange. Unlike numbers, booleans are not something most people think about on a daily basis. In programming, though, they play a very special role: they allow the programmer to tell the program how to make decisions.
+The `bool` type was mentioned in Lesson 1. This data type may seem rather foreign and strange. Unlike numbers and text, booleans are not something most people think about on a daily basis. In programming, though, they play a very special role: they allow the programmer to tell the program how to make decisions.
 
 Intimately tied to the `bool` is the `if` keyword. `if` lets the computer know that you want it to perform a command if some condition is met. You define the condition for the program.
 
