@@ -83,7 +83,7 @@ else
 ```
 
 ### Loops
-Lesson 1 said that a program's role is to automate computations. We can make this considerably easier using loops. A loop is a section of code that tells the computer to repeat command(s) several times. There are two basic kinds of loops: `for` loops and `while` loops. A `for` loop performs a set of commands a defined number of times. A `while` loop performs a set of commands as long as a condition is `true`.
+Lesson 1 said that a program's role is to automate computations. We can make this considerably easier using loops. A loop is a section of code that tells the computer to repeat command(s) several times. There are two basic kinds of loops: `for` loops and `while` loops. A `while` loop performs a set of commands as long as a condition is `true`. A `for` loop is actually just a different way to write a while loop, but it is structured with the intention of performing a set of commands a defined number of times. 
 
 Here's an example of a while loop:
 ```cs
