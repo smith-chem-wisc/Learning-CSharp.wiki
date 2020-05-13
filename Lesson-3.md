@@ -111,7 +111,7 @@ while ([condition])
 The structure of a `for` loop looks a little strange:
 
 ```cs
-for (int i = 0; i < 10; i = i++)
+for (int i = 0; i < 10; i++)
 {
    Console.WriteLine(i);
 }
