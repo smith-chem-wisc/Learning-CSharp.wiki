@@ -117,7 +117,7 @@ for (int i = 0; i < 10; i = i++)
 }
 ```
 
-but it is actually identical to the above while loop example; however, much of the syntax is just compressed into one line. Again, we first declare an integer `i` and initialize it to 0. The loop continues until `i` is less than 10. After each iteration of the loop, `i` is incremented.
+but it is actually identical to the above while loop example; however, much of the syntax is just compressed into one line. Again, we first declare an integer `i` and initialize it to 0. The loop continues as long as `i` is less than 10. After each iteration of the loop, `i` is incremented.
 
 Thus the typical structure of a loop becomes:
 ```cs
