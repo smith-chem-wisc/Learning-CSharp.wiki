@@ -144,7 +144,7 @@ Generally speaking, `for` loops are preferred because it is harder to make very 
 ## Homework 3
 ### Calculator - Part 3
 * For this homework, use `int` and `int.Parse` instead of `double` and `double.Parse` to store numbers from the console input.
-* Write a conditional statement that prints "The input is divisible by 2 and 4" if the input is divisible by 2 and 4. If the number is not divisible by 2 and 4, print "The input is not divisible by 2 and 4".
+* Write a conditional statement that prints "The input is divisible by 3 and 4" if the input is divisible by 3 and 4. If the number is not divisible by 3 and 4, print "The input is not divisible by 3 and 4".
 * Write a `for` loop that prints multiples of 2, ending at 10.
 * Write a `while` loop that does the same.
 * Write a new function that computes the factorial of a number. Hint: You will need to use a loop and conditional statement(s). This can be quite challenging for beginners, so seek help from colleagues if you need to. You may want to print intermediate results to the console so you can manually check each stage of your math.
