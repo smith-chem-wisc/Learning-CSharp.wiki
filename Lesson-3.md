@@ -138,7 +138,7 @@ for (int i = [starting value]; i > [end value - 1]; i--)
 
 Note the reversal of the `<` to `>` and the switch from `i++` to `i--`.
 
-Generally speaking, `for` loops are preferred because it is harder to make very bad mistakes, even though syntactically they are more difficult to understand at first compared to `while` loops. Try running the example of a `while` loop above but remove the `i = i + 1;` line. You will notice that the `while` loop never finishes; it prints 0 forever. This is called an _infinite loop_: a loop that never ends. **If you write `while` loops, the risk of writing a program that never finishes is high. Be extremely judicious in your use of while loops.** Try to avoid using them, and if you do really have to use one, be very careful about your logic to make sure that it will actually end at some point no matter what input is put in to your program.
+Generally speaking, `for` loops are preferred because it is harder to make very bad mistakes, even though syntactically they are more difficult to understand at first compared to `while` loops. Try running the example of a `while` loop above but remove the `i = i + 1;` line. You will notice that the `while` loop never finishes; it prints 0 forever. This is called an _infinite loop_: a loop that never ends. **If you write `while` loops, the risk of writing a program that never finishes is high. Be extremely judicious in your use of `while` loops.** Try to avoid using them, and if you do really have to use one, be very careful about your logic to make sure that it will actually end at some point no matter what input is put in to your program.
 
 
 ## Homework 3
