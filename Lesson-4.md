@@ -5,3 +5,6 @@
 #### Integer math
 #### Maximum values
 #### Switches
+
+## Homework 4
+### Calculator - Part 4
