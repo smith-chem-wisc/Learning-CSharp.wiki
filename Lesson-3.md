@@ -85,18 +85,39 @@ else
 ### Loops
 The first lesson said that a program's role is to automate computations. We can make this considerably easier using loops. A loop is a section of code that tells the computer to repeat command(s) several times. There are two basic kinds of loops: `for` loops and `while` loops. A `for` loop performs a set of commands a defined number of times. A `while` loop performs a set of commands as long as a condition is `true`.
 
-The structure of a `for` loop is a little strange, but let's break it down:
+Here's an example of a while loop:
+```cs
+int i = 0;
+while (i < 10)
+{
+   Console.WriteLine(i);
+   i = i + 1;
+}
+```
+
+Before the while loop starts, a new integer called `i` is declared and initialized to 0. The `while` loop is entered and continues as long as `i` is less than 10. During each iteration of the loop, `i` is set to `i + 1`. If you run this code, you will see that `i` starts at 0 and ends at 9. This is easy to observe because we wrote `i` to the console at each iteration.
+
+The `i = i + 1` step is called _incrementing_ `i`, and is often shortened by using the increment operator `++`. Thus `i = i + 1` can be replaced with `i++`. The decrement operator is `--`, which is similar; it decreases the number by 1 (i.e., `i = i - 1` becomes `i--`).
+
+The generic structure of a `while` loop is:
 
 ```cs
-for (int i = 0; i < 10; i = i + 1)
+while ([condition])
+{
+
+}
+```
+
+The structure of a `for` loop looks a little strange:
+
+```cs
+for (int i = 0; i < 10; i = i++)
 {
    Console.WriteLine(i);
 }
 ```
 
-The loop first declares a new integer called `i` and initializes it to 0. The loop continues as long as `i` is less than 10. After each iteration of the loop completes, `i` is set to `i + 1`. If you run this code, you will see that `i` starts at 0 and ends at 9. This is easy to observe because we wrote `i` to the console at each iteration.
-
-The `i = i + 1` step is called _incrementing_ `i`, and is often shortened by using the increment operator `++`. Thus `i = i + 1` can be replaced with `i++`. The decrement operator is `--`, which is similar; it decreases `i` by 1 (i.e., `i = i - 1`).
+but it is actually identical to the above while loop example; however, much of the syntax is just compressed into one line. Again, we first declare an integer `i` and initialize it to 0. The loop continues until `i` is less than 10. After each iteration of the loop, `i` is incremented.
 
 Thus the typical structure of a loop becomes:
 ```cs
@@ -117,26 +138,7 @@ for (int i = [starting value]; i > [end value - 1]; i--)
 
 Note the reversal of the `<` to `>` and the switch from `i++` to `i--`.
 
-A while loop is different in structure but can accomplish the same tasks:
-
-```cs
-while ([condition])
-{
-
-}
-```
-
-For example: 
-```cs
-int i = 10;
-while (i > 0)
-{
-   Console.WriteLine(i);
-   i--;
-}
-```
-
-Generally speaking, `for` loops are preferred because it is harder to make very bad mistakes. Try running the example of a `while` loop above but remove the `i--;` line. You will notice that the `while` loop never finishes; it prints 10 forever. This is called an _infinite loop_: a loop that never ends. **If you write `while` loops, the risk of writing a program that never finishes is high. Be extremely judicious in your use of while loops.** Try to avoid using them, and if you do really have to use one, be very careful about your logic to make sure that it will actually end at some point no matter what input is put in to your program.
+Generally speaking, `for` loops are preferred because it is harder to make very bad mistakes, even though syntactically they are more difficult to understand at first compared to `while` loops. Try running the example of a `while` loop above but remove the `i = i + 1;` line. You will notice that the `while` loop never finishes; it prints 0 forever. This is called an _infinite loop_: a loop that never ends. **If you write `while` loops, the risk of writing a program that never finishes is high. Be extremely judicious in your use of while loops.** Try to avoid using them, and if you do really have to use one, be very careful about your logic to make sure that it will actually end at some point no matter what input is put in to your program.
 
 
 ## Homework 3
