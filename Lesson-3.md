@@ -16,7 +16,7 @@ if (parsedInputIsLessThanThree)
 }
 ```
 
-The above code determines if the input number is less than three; if it is less than three, print out "Input is less than 3". It uses a special operator, `<`, to determine whether the input is less than three. The `<` operator returns a boolean value; the input is either less than three (true) or it is not less than three (false). The `<` operator is called a _conditional operator_ because it returns a `bool` as output.
+The above code determines if the input number is less than three; if it is less than three, print out "Input is less than 3". It uses a special operator, `<`, to determine whether `parsedInput` is less than three. The `<` operator returns a boolean value; the input is either less than three (true) or it is not less than three (false). The `<` operator is called a _conditional operator_ because it returns a `bool` as output.
 
 The `if` statement can be condensed to:
 ```cs
