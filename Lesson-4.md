@@ -49,11 +49,12 @@ A comment is a line of code that doesn't get compiled and doesn't need to follow
 
 9. _Use of whitespace._
 
+10. _Avoid complexity._
+
 
 There are many opinions about code style - ask 10 different programmers about how to style code and you will get 10 different answers. Each team and/or project will probably have its own style(s). The developers on the project will help you structure your code appropriately.
 
 ### Miscellaneous Topics
-#### Reading and writing to files on the hard disk
 #### Integer math
 #### Maximum values
 #### Switches
