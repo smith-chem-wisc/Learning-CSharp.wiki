@@ -1,5 +1,5 @@
 ### Code Style
-Much like writing prose, writing code involves stylistic choices. Some books or articles are quite easy reads and communicate their intent and content clearly, and others confuse and obfuscate. The same is true of code. Here we will discuss some basic tenants and tactics of code style.
+Much like writing prose, writing code involves stylistic choices. Some books or articles are easy to read and communicate their intent and content clearly; others confuse and obfuscate. The same is true of code. Here we will discuss some basic tenants and tactics of code style.
 
 The core tenant is:
 
