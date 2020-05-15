@@ -3,7 +3,7 @@ Much like writing prose, writing code involves stylistic choices. Some books or 
 
 The core tenant is:
 
-_**Make your code easy to read and understand.**_
+_**Make your code easy to understand and maintain.**_
 
 The reason why code readability is so important is because the code you write must often be maintained by other people. Alternatively, it must be maintained by "future you" - you a month or a year from now, etc. Believe it or not, you will end up writing so much code over your career that you will forget how some of it works. Code style helps you re-familiarize yourself with your old code. If your code cannot be understood by others, it cannot be maintained, and it must either be rewritten or removed entirely.
 
