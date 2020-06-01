@@ -73,14 +73,24 @@ Code style is somewhat subjective and varies between programming languages, but 
 
 8. _Characters per line._
 
+    It is best to limit how wide a line of code is; generally, if you need to scroll over to see the end of the line, it is too long. Of course, monitors are of varying sizes, and some developers impose a character limit on a single line of code (for example, [80 characters](https://nickjanetakis.com/blog/80-characters-per-line-is-a-standard-worth-sticking-to-even-today) maximum per line). While I will not recommend a particular number of characters, simply know that it is good to keep an eye on how long your lines are, and try to maintain readability.
 
 9. _Use of whitespace._
 
+    As you have probably noticed with loops and conditionals, there is a convention to put spaces before the body of the loop/conditional. This is for readability; it helps to define the loop/conditional for the human eye. Adding a space after a for, while, if, operator, comment declaraction, etc. is also good practice. For example:
+
+    ```cs
+    //not like this
+    // like this
+    ```
 
 10. _Avoid complexity._
 
+    This one is difficult to provide examples of, and perhaps most difficult to follow when you are at an intermediate level. At the beginning, you will only know how to write simple code, and so it can be easily understood and maintained. At the intermediate level, you know enough to be dangerous - enough to write complex code but not understand why it is problematic to do so. At higher levels of understanding, you will be able to solve a problem in many different ways and compare the pros and cons of each. There is sometimes a tradeoff between complexity (i.e., readability) and efficiency (speed). However, complexity carries its own problems; mistakes are introduced through incomplete understanding of the code you and others write. That is why an intermediate level of understanding often results in a more error-prone solution. Even if you understand your code completely, the risk of another developer not fully understanding your code and introducing mistakes with it is high. The simpler your code, the fewer mistakes you and others will make.
 
 There are many opinions about code style - ask 10 different programmers about how to style code and you will get 10 different answers. Each team and/or project will probably have its own style(s). The developers on the project will help you structure your code appropriately.
+
+You may be thinking that these guidelines are pedantic and not worth investing time in to follow. _Do not fall in to this trap._ It is probably even more important to follow stylistic rules/guidelines than to learn the syntax of a programming language. Learning these will help you make fewer mistakes (reducing the amount of time spent on maintenance) and reduce interpersonal friction with other developers on large projects.
 
 ### Miscellaneous Topics
 #### Integer math
