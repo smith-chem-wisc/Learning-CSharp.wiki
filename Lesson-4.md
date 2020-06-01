@@ -69,7 +69,7 @@ Code style is somewhat subjective and varies between programming languages, but 
     double myNumber2 = 3.0;
     ```
 
-    If you mouse over the `var` in Visual Studio, you will see that the `var` is actually of the `double` type. When we assigned the value of `myNumber` to `3.0`, this is unambiguously a `double`; the `double` type does not actually need to be declared. Generally speaking, I prefer explicit typing in most cases but `var` is helpful at times to in shorten the line of code to make it more readable. It is generally regarded as bad practice to use `var` if the type is ambiguous to the reader, even if the type is unambiguous to the compiler.
+    If you mouse over the `var` in Visual Studio, you will see that the `var` is actually of the `double` type. When we assigned the value of `myNumber` to `3.0`, this is unambiguously a `double`; the `double` type does not actually need to be declared. Generally speaking, I prefer explicit typing in most cases but `var` is helpful at times to shorten the line of code to make it more readable. It is generally regarded as bad practice to use `var` if the type is ambiguous to the reader, even if the type is unambiguous to the compiler.
 
 8. _Characters per line._
 
