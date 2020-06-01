@@ -54,8 +54,8 @@ Code style is somewhat subjective and varies between programming languages, but 
     You can actually use conditionals (if/else) and loops (for/while) without curly brackets if the body of the conditional/loop is only one line. For example:
 
     ```cs
-    if (3 > myVariable)`
-       `Console.WriteLine("Test");
+    if (3 > myVariable)
+       Console.WriteLine("Test");
     ```
 
     This is valid code because the Console.WriteLine statement is only one line of code; however, it is more difficult to maintain and arguably harder to read compared to using curly brackets. Curly brackets are preferred because if a second line must be added to the body, it is easier to do so if the curly brackets are already there. Secondly, explicitly using curly brackets helps the eye to see the body of the code as one cohesive unit.
