@@ -93,9 +93,88 @@ There are many opinions about code style - ask 10 different programmers about ho
 You may be thinking that these guidelines are pedantic and not worth investing time in to follow. _Do not fall in to this trap._ It is probably even more important to follow stylistic rules/guidelines than to learn the syntax of a programming language. Learning these will help you make fewer mistakes (reducing the amount of time spent on maintenance) and reduce interpersonal friction with other developers on large projects.
 
 ### Miscellaneous Topics
+#### Break and continue
+The `break` statement prematurely ends a loop, and `continue` continues to the next iteration.
+
+For example:
+```cs
+for (int i = 0; i < 10; i++)
+{
+   if (i == 1)
+   {
+      continue;
+   }
+
+   if (i == 7)
+   {
+      break;
+   }
+
+   Console.WriteLine(i);
+}
+```
+
+The loop will print `0`, skip `1`, then print `2` through `6`, then exit the loop before `7` is printed.
+
 #### Integer math
+The `int` type behaves a little strangely with the division operator `/`. It will round down any result to the nearest whole number. For example, `6 / 5` evaluates to `1`, not `1.2`. This type of math is called integer math; it only occurs when both sides of the operator are `int`s. If you want to get a `double` out as a result, you can convert one or both of the numbers to `double`s. For example, `6.0 / 5` produces `1.2` as a result. You can also _cast_ (a way to convert types) an `int` to a `double`.
+
+```cs
+int myNumber = 3;
+int mySecondNumber = 4;
+double result = (double)myNumber / mySecondNumber;
+Console.WriteLine(result);
+```
+
 #### Maximum values
+Types such as `int`, `double`, etc. have maximum and minimum values because the amount of data that can be stored in them is limited by the compiler (and the operating system). For example, an `int` has a maximum value of about 2 billion and a minimum value of negative 2 billion. If a numerical type exceeds its maximum value, it will wrap around (overflow) into the negative side; for example:
+
+```cs
+int myNumber = 2147483647;
+
+// this prints 2147483647
+Console.WriteLine(myNumber);
+
+myNumber++;
+
+// this prints -2147483648
+Console.WriteLine(myNumber);
+```
+
+Reference:
+https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/integral-numeric-types
+
 #### Switches
+Some `if` statements can be simplified with a `switch` statement. A `switch` is best when there are many paths through a condition block, and the paths are small.
+
+For example:
+```cs
+int myNumber = int.Parse(Console.ReadLine());
+switch (myNumber)
+{
+   case 1: Console.WriteLine("Number is one"); break;
+   case 2: Console.WriteLine("Number is two"); break;
+   case 3: Console.WriteLine("Number is three"); break;
+   case 4: Console.WriteLine("Number is four"); break;
+   default: Console.WriteLine("Not 1, 2, 3, or 4"); break;
+}
+```
+
+The switch statement is equivalent to:
+
+```cs
+if (myNumber == 1)
+{
+   Console.WriteLine("Number is one");
+}
+else if (myNumber == 2)
+{
+   Console.WriteLine("Number is two");
+}
+...
+```
+
+The switch clearly takes less space and can be more readable in many contexts. Putting the `break` statement on the same line as the rest is a stylistic choice and some developers prefer to have it on a separate line.
 
 ## Homework 4
 ### Calculator - Part 4
