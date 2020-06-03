@@ -26,3 +26,17 @@ You can now click the "Continue" button at the top (the green arrow, where the b
 You can also add conditions to breakpoints, so that the code only hits the breakpoint when the condition is met. This can sometimes cause the program to be quite slow, but it is a useful feature. After adding a breakpoint, right-click on it (the red circle) and select "Conditions...". You can now add a conditional statement that will specify the condition for when the breakpoint is hit. For example, I have added the condition `i == 2`, which will cause the breakpoint to be hit when `i` is equal to `2`.
 
 ![](https://user-images.githubusercontent.com/24705713/83669780-ba273d80-a597-11ea-9f93-ac7d0aca582b.png)
+
+## Homework 5
+### Calculator - Part 5
+* Implement a new operator, `exp`, which computes an exponent.
+
+For example, if a user inputs:
+
+`3`
+
+`exp`
+
+`4`
+
+The result should be 81 (i.e., 3^4). Use breakpoints to stop the program at the beginning of your method (the opening curly bracket), the beginning of the loop body, the end of the loop body, and the end of the method. When each breakpoint is hit, look at the variables which store your data (intermediate results, etc.).
