@@ -10,4 +10,6 @@ Technically, `int`, `double`, etc. are not objects but are _primitive data types
 
 ### Constructors
 
+### Object instantiation (i.e., creation)
+
 ### Object Equality
