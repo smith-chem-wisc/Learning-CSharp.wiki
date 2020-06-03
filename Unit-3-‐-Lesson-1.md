@@ -8,3 +8,6 @@ A type is defined by a piece of code called a _class_. You can think of a class 
 
 Technically, `int`, `double`, etc. are not objects but are _primitive data types_. Objects function pretty similarly though, in many ways, though there are some important differences between primitives and objects which we will discuss. However, for now, you can think of them as generally the same thing.
 
+### Constructors
+
+### Object Equality
