@@ -188,3 +188,4 @@ Calculate the square root of 3 and print it out.
 
 * Make the calculator not exit until the user types `exit`. (Hint: use a `while` loop.)
 * If a user puts in an operator that is not recognized, print a useful error message.
+* Write a summary comment (///) before each method definition that explains what the method does. Show your code to a colleague and see if they understand what your methods do from the comments.
