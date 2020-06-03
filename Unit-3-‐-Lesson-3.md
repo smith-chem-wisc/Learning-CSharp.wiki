@@ -1,3 +1,3 @@
 ### Static vs. Instance Variables
 
-### public/private methods, properties, and classes
+### Public/private methods, properties, and classes
