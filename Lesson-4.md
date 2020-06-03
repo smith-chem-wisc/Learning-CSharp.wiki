@@ -178,7 +178,7 @@ The switch clearly takes less space and can be more readable in many contexts. P
 
 ## Homework 4
 ### Calculator - Part 4
-* Write a calculator that will read in a number, store it in a variable, then read in an operator and store it in another variable (`string` type). Read in another number if the operator requires two numbers. Implement the following functions: add (+), subtract (-), multiply (*), divide (/), remainder (%), power (^), factorial (!), square root (sqrt), is prime number (?).
+* Write a calculator that will read in a number, store it in a variable, then read in an operator and store it in another variable (`string` type). Read in another number if the operator requires two numbers. Implement the following functions: add (+), subtract (-), multiply (*), divide (/), remainder (%), factorial (!), square root (sqrt), is prime number (?).
 
 For example, if a user inputs:
 `3`
