@@ -90,7 +90,7 @@ Code style is somewhat subjective and varies between programming languages, but 
 
 There are many opinions about code style - ask 10 different programmers about how to style code and you will get 10 different answers. Each team and/or project will probably have its own style(s). The developers on the project will help you structure your code appropriately.
 
-You may be thinking that these guidelines are pedantic and not worth investing time in to follow. _Do not fall in to this trap._ It is probably even more important to follow stylistic rules/guidelines than to learn the syntax of a programming language. Learning these will help you make fewer mistakes (reducing the amount of time spent on maintenance) and reduce interpersonal friction with other developers on large projects.
+You may be thinking that these guidelines are pedantic and not worth investing time in to follow. _Do not fall in to this trap._ **It is probably even more important to follow stylistic rules/guidelines than to learn the syntax of a programming language.** Learning these will help you make fewer mistakes (reducing the amount of time spent on maintenance) and reduce interpersonal friction with other developers on large projects.
 
 ### Miscellaneous Topics
 #### Break and continue
