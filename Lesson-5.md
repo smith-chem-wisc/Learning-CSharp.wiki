@@ -13,7 +13,7 @@ Breakpoints were created to solve the problems just mentioned. They allow you to
 
 Breakpoints are very easy to use in Visual Studio. You can add a breakpoint by right-clicking on a line and going to Breakpoint -> Insert Breakpoint. A faster way to accomplish the same thing is to click on the gray bar to the left of the line numbers. A red circle should appear at that location, and the code line should be highlighted red. 
 
-![](https://user-images.githubusercontent.com/24705713/83669778-ba273d80-a597-11ea-92fc-0f043e149297.png)
+![](https://user-images.githubusercontent.com/24705713/83670067-302ba480-a598-11ea-94f1-121e8ff8f376.png)
 
 If you start your program, the code *before* the breakpoint will be executed. The line will be highlighted yellow when the breakpoint is "hit". The line of the breakpoint itself will not be executed.
 
