@@ -29,13 +29,13 @@ You can also add conditions to breakpoints, so that the code only hits the break
 
 ## Homework 5
 ### Calculator - Part 5
-* Implement a new operator, `exp`, which computes an exponent.
+* Implement a new operator, `^`, which computes an exponent.
 
 For example, if a user inputs:
 
 `3`
 
-`exp`
+`^`
 
 `4`
 
