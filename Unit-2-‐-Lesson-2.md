@@ -37,3 +37,5 @@ public void TestFactorial()
    Assert.That(output == expectedOutput);
 }
 ```
+
+Now we will run the unit test. The Test Explorer may be visible (usually on the left side) but if it's not, go to `Test` -> `Test Explorer`. Expand the arrows until you find the TestFactorial test; right click it and select `Run`. After a few seconds your unit test should pass (it will show a green checkmark next to the test). You can also click `Debug` instead of `Run`, which will allow you to use breakpoints to stop the code at places of your choosing, though it is slightly slower.
