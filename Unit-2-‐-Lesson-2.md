@@ -1,5 +1,3 @@
-***This lesson is under construction.***
-
 ### Unit tests
 A critically important and relatively recently popularized (~1990s) tool in debugging is the *unit test*. A unit test is code that tests a unit (a very small region) of your program. For example, you may test the factorial operation of your calculator program by inputting `4` and expecting to see `24` as a result. If you put in `4` and get out `24`, presumably the factorial operation is working correctly; if a different value is returned, then the factorial operation has a bug in it. 
 
@@ -39,3 +37,7 @@ public void TestFactorial()
 ```
 
 Now we will run the unit test. The Test Explorer may be visible (usually on the left side) but if it's not, go to `Test` -> `Test Explorer`. Expand the arrows until you find the TestFactorial test; right click it and select `Run`. After a few seconds your unit test should pass (it will show a green checkmark next to the test). You can also click `Debug` instead of `Run`, which will allow you to use breakpoints to stop the code at places of your choosing, though it is slightly slower.
+
+## Homework 5
+### Calculator - Part 5
+* Write several unit tests, one for each of your calculator's operations (addition, subtraction, multiplication, etc.). Make sure the unit tests pass.
