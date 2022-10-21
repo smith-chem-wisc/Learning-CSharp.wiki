@@ -20,18 +20,18 @@ The following is an outline of the course content and will be updated (and links
 * breakpoints
 * unit tests & assertions
 
-**UNIT 3 - OBJECT-ORIENTED PROGRAMMING**
+**UNIT 3 - OBJECT-ORIENTED PROGRAMMING** [WIP]
 * objects (data storage, equality of objects); constructors
 * pointers and memory; null pointers
 * static vs instance variables
 
-**UNIT 4 - DATA STRUCTURES AND ALGORITHMS**
+**UNIT 4 - DATA STRUCTURES AND ALGORITHMS** [WIP]
 * data structures (array, list; pros and cons, how to choose which to use)
 * algorithms and computational efficiency
   * formalism: O-notation
 * hashcodes (+hashsets, dictionaries)
 
-**UNIT 5 - ADVANCED AND MISCELLANEOUS TOPICS**
+**UNIT 5 - ADVANCED AND MISCELLANEOUS TOPICS** [WIP]
 * linq
 * try/catch/throw and exceptions
 * parallelization and parallel debugging
@@ -40,7 +40,7 @@ The following is an outline of the course content and will be updated (and links
 * interfaces, abstract methods/classes
 * inheritance
 
-**UNIT 6 - PROJECT MANAGEMENT**
+**UNIT 6 - PROJECT MANAGEMENT** [WIP]
 * team-based programming on large, persistent projects
 * github - cloning, forks, branches, pull requests, merge conflicts, code review
 * libraries and nuget packages
